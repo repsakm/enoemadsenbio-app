@@ -1,6 +1,6 @@
 {
- "versionCode": 148,
- "versionName": "1.0.148",
+ "versionCode": 149,
+ "versionName": "1.0.149",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "QR-koden i Indstillinger fører nu til embio.lovable.app/activate\nRulningen i menuen er lige hurtig på alle bokse\nNyt: EM BIO til Windows og Samsung-tv"
+ "notes": "Live TV: forhåndsvisningen stopper ikke længere af sig selv\nTilbage fra en kanal: man står på den kanal, man havde åben\nSamsung: tv'ets pauseskærm kommer ikke frem, mens der vises tv"
 }
