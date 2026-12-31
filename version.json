@@ -1,6 +1,6 @@
 {
- "versionCode": 142,
- "versionName": "1.0.142",
+ "versionCode": 148,
+ "versionName": "1.0.148",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Livebilledet i Live TV sidder nu i rammen\nPrikker og ikoner klistrer ikke længere til teksten"
+ "notes": "QR-koden i Indstillinger fører nu til embio.lovable.app/activate\nRulningen i menuen er lige hurtig på alle bokse\nNyt: EM BIO til Windows og Samsung-tv"
 }
