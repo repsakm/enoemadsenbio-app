@@ -1,6 +1,6 @@
 {
- "versionCode": 149,
- "versionName": "1.0.149",
+ "versionCode": 152,
+ "versionName": "1.0.152",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Live TV: forhåndsvisningen stopper ikke længere af sig selv\nTilbage fra en kanal: man står på den kanal, man havde åben\nSamsung: tv'ets pauseskærm kommer ikke frem, mens der vises tv"
+ "notes": "[pc] [samsung] Indstillinger vises rigtigt på ældre Samsung-tv\n- Siden Indstillinger er ikke længere klemt sammen på 65\"-tv'et\n- M3U-links og ekstra kanaler virker nu også på ældre Samsung-tv"
 }
