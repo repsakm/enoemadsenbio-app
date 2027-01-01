@@ -1,6 +1,6 @@
 {
- "versionCode": 156,
- "versionName": "1.0.156",
+ "versionCode": 157,
+ "versionName": "1.0.157",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "[pc] [samsung] Vælg selv dine kanaler på embio.lovable.app/admin\n- Nyt under Indstillinger: Styr kanaler fra hjemmesiden\n- Vælg grupper og kanaler ét sted – alle dine enheder følger med\n- Ny Samsung-udgave kun med IPTV, uden Jellyfin"
+ "notes": "[pc] [samsung] Styr kanaler: prøver igen og viser den rigtige årsag\n- Svarer udbyderen ikke første gang, prøver appen igen og bruger ellers den gemte kanalliste\n- Lykkes det ikke, står der hvorfor"
 }
