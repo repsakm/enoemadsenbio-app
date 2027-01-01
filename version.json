@@ -1,6 +1,6 @@
 {
- "versionCode": 161,
- "versionName": "1.0.161",
+ "versionCode": 162,
+ "versionName": "1.0.162",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "[pc] [samsung] Bruger udbyderens M3U-liste, når kanalerne ikke udleveres enkeltvis\n- Siger udbyderen nej til kanallisten (fejl 512), hentes kanaler og film fra din M3U-liste i stedet\n- Første gang kan det tage et minuts tid"
+ "notes": "[pc] [samsung] IPTV virker nu på Samsung-tv fra 2018 (fejl 512)\n- Login blev ikke sendt med til IPTV-udbyderen på de ældste tv. Det er rettet"
 }
