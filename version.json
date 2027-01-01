@@ -1,6 +1,6 @@
 {
- "versionCode": 160,
- "versionName": "1.0.160",
+ "versionCode": 161,
+ "versionName": "1.0.161",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "[pc] [samsung] Henter kanaler uden om browseren, når udbyderen kræver det\n- Afviser din IPTV-udbyder tv'et (fejl 512), henter appen kanalerne på en anden måde\n- Kræver, at appen installeres igen med den nyeste fil fra embio.lovable.app"
+ "notes": "[pc] [samsung] Bruger udbyderens M3U-liste, når kanalerne ikke udleveres enkeltvis\n- Siger udbyderen nej til kanallisten (fejl 512), hentes kanaler og film fra din M3U-liste i stedet\n- Første gang kan det tage et minuts tid"
 }
