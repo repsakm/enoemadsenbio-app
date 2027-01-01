@@ -1,6 +1,6 @@
 {
- "versionCode": 162,
- "versionName": "1.0.162",
+ "versionCode": 163,
+ "versionName": "1.0.163",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "[pc] [samsung] IPTV virker nu på Samsung-tv fra 2018 (fejl 512)\n- Login blev ikke sendt med til IPTV-udbyderen på de ældste tv. Det er rettet"
+ "notes": "Tv-guiden er der med det samme\n- Hele guiden hentes på én gang i baggrunden og gemmes på enheden\n- Programmerne vises straks, når du skifter kanal, og guiden fornyes hver 8. time\n- Kanaler uden guide låner den fra samme kanal i en anden kvalitet"
 }
