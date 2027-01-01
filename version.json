@@ -1,6 +1,6 @@
 {
- "versionCode": 154,
- "versionName": "1.0.154",
+ "versionCode": 155,
+ "versionName": "1.0.155",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "[pc] [samsung] Virker nu også på Samsung-tv fra 2018\n- Kan installeres på UE55NU7475 og andre Samsung-tv fra 2018\n- Plakater, temavalg, knapper og kodetaster vises rigtigt på ældre tv\n- Live TV vælger altid en kanal med det samme"
+ "notes": "Vælg selv dine kanaler på embio.lovable.app/admin\n- Nyt under Indstillinger: Styr kanaler fra hjemmesiden\n- Vælg grupper og kanaler til Live TV, film og serier ét sted – alle dine enheder følger med\n- Ny Samsung-udgave kun med IPTV, uden Jellyfin"
 }
