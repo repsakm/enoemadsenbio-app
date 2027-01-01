@@ -1,6 +1,6 @@
 {
- "versionCode": 163,
- "versionName": "1.0.163",
+ "versionCode": 164,
+ "versionName": "1.0.164",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "Tv-guiden er der med det samme\n- Hele guiden hentes på én gang i baggrunden og gemmes på enheden\n- Programmerne vises straks, når du skifter kanal, og guiden fornyes hver 8. time\n- Kanaler uden guide låner den fra samme kanal i en anden kvalitet"
+ "notes": "Senest tilføjet under Film og Serier\n- Ny \"Senest tilføjet\" i menuen Film og Serier, både for dine egne drev og IPTV\n- Du kan se, hvornår titlen kom til, fx I dag eller 3 dage siden\n- En serie rykker frem, når der kommer nye afsnit"
 }
