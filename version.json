@@ -1,6 +1,6 @@
 {
- "versionCode": 164,
- "versionName": "1.0.164",
+ "versionCode": 165,
+ "versionName": "1.0.165",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "Senest tilføjet under Film og Serier\n- Ny \"Senest tilføjet\" i menuen Film og Serier, både for dine egne drev og IPTV\n- Du kan se, hvornår titlen kom til, fx I dag eller 3 dage siden\n- En serie rykker frem, når der kommer nye afsnit"
+ "notes": "Glas: Tilbage går op til kategorierne i Live TV\n- Tryk Tilbage i kanallisten for at komme op til kategorierne. Pil op derfra går til fanerne\n- Tryk Tilbage igen for at komme til forsiden\n- Nyt: Senest tilføjet under Film og Serier, både for dine egne drev og IPTV"
 }
