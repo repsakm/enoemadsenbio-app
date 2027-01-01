@@ -1,6 +1,6 @@
 {
- "versionCode": 159,
- "versionName": "1.0.159",
+ "versionCode": 160,
+ "versionName": "1.0.160",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "[pc] [samsung] Forbindelsestest, når IPTV-udbyderen afviser appen\n- Kan kanallisten ikke hentes, prøver appen flere måder og viser, hvad der går galt"
+ "notes": "[pc] [samsung] Henter kanaler uden om browseren, når udbyderen kræver det\n- Afviser din IPTV-udbyder tv'et (fejl 512), henter appen kanalerne på en anden måde\n- Kræver, at appen installeres igen med den nyeste fil fra embio.lovable.app"
 }
