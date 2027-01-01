@@ -1,6 +1,6 @@
 {
- "versionCode": 165,
- "versionName": "1.0.165",
+ "versionCode": 166,
+ "versionName": "1.0.166",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "Glas: Tilbage går op til kategorierne i Live TV\n- Tryk Tilbage i kanallisten for at komme op til kategorierne. Pil op derfra går til fanerne\n- Tryk Tilbage igen for at komme til forsiden\n- Nyt: Senest tilføjet under Film og Serier, både for dine egne drev og IPTV"
+ "notes": "Knappen Næste skifter afsnit i serier\n- Næste på fjernbetjeningen (eller Kanal op) går til næste afsnit. I film springer den 5 minutter frem\n- Forrige (eller Kanal ned) går 5 minutter tilbage\n- Vælg selv i Indstillinger under Afspilning, om Næste skal springe 5 minutter i serier også"
 }
