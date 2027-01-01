@@ -1,6 +1,6 @@
 {
- "versionCode": 153,
- "versionName": "1.0.153",
+ "versionCode": 154,
+ "versionName": "1.0.154",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "[pc] [samsung] Virker nu også på Samsung-tv fra 2018\n- Kan installeres på UE55NU7475 og andre Samsung-tv fra 2018\n- Plakater, temavalg og kodetaster vises rigtigt på ældre tv\n- Live TV vælger altid en kanal med det samme"
+ "notes": "[pc] [samsung] Virker nu også på Samsung-tv fra 2018\n- Kan installeres på UE55NU7475 og andre Samsung-tv fra 2018\n- Plakater, temavalg, knapper og kodetaster vises rigtigt på ældre tv\n- Live TV vælger altid en kanal med det samme"
 }
