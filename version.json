@@ -1,6 +1,6 @@
 {
- "versionCode": 157,
- "versionName": "1.0.157",
+ "versionCode": 158,
+ "versionName": "1.0.158",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "[pc] [samsung] Styr kanaler: prøver igen og viser den rigtige årsag\n- Svarer udbyderen ikke første gang, prøver appen igen og bruger ellers den gemte kanalliste\n- Lykkes det ikke, står der hvorfor"
+ "notes": "[pc] [samsung] Virker med udbydere, der afviser browsere (fejl 512)\n- Appen præsenterer sig nu som en IPTV-afspiller, ligesom på Android og Windows\n- Får du fejl 512, så installer appen igen med den nyeste fil fra embio.lovable.app"
 }
