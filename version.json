@@ -1,6 +1,6 @@
 {
- "versionCode": 158,
- "versionName": "1.0.158",
+ "versionCode": 159,
+ "versionName": "1.0.159",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "[pc] [samsung] Virker med udbydere, der afviser browsere (fejl 512)\n- Appen præsenterer sig nu som en IPTV-afspiller, ligesom på Android og Windows\n- Får du fejl 512, så installer appen igen med den nyeste fil fra embio.lovable.app"
+ "notes": "[pc] [samsung] Forbindelsestest, når IPTV-udbyderen afviser appen\n- Kan kanallisten ikke hentes, prøver appen flere måder og viser, hvad der går galt"
 }
