@@ -1,6 +1,6 @@
 {
- "versionCode": 168,
- "versionName": "1.0.168",
+ "versionCode": 169,
+ "versionName": "1.0.169",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Biograf: menuen over scenen er rund på alle tv'er\n- Nyt tema: Nordisk. Vælg det i Indstillinger under Udseende\n- Film som biograf: tæppet går, og du skifter mellem titlerne med venstre og højre\n- Telefonen som fjernbetjening: kobl den til i Indstillinger"
+ "notes": "Rettelse: Kobl telefonen til kan nu vælges med fjernbetjeningen\n- Pilene springer ikke længere forbi små knapper i Indstillinger"
 }
