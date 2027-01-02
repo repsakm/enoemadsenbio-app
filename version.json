@@ -1,6 +1,6 @@
 {
- "versionCode": 169,
- "versionName": "1.0.169",
+ "versionCode": 170,
+ "versionName": "1.0.170",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Rettelse: Kobl telefonen til kan nu vælges med fjernbetjeningen\n- Pilene springer ikke længere forbi små knapper i Indstillinger"
+ "notes": "Kanalliste på telefonens fjernbetjening\n- Stå på Live TV og swipe til siden på telefonen: alle kanaler med logo og program\n- Kategorier øverst. Tryk på en kanal for at se den på tv'et"
 }
