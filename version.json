@@ -1,6 +1,6 @@
 {
- "versionCode": 170,
- "versionName": "1.0.170",
+ "versionCode": 171,
+ "versionName": "1.0.171",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Kanalliste på telefonens fjernbetjening\n- Stå på Live TV og swipe til siden på telefonen: alle kanaler med logo og program\n- Kategorier øverst. Tryk på en kanal for at se den på tv'et"
+ "notes": "Telefonen kan også styre selve Samsung-tv'et\n- Tænd og sluk, vælg kilde og skru op og ned for tv'et fra telefonens fjernbetjening\n- Kobl det til på telefonen: swipe op, og tryk Find tv"
 }
