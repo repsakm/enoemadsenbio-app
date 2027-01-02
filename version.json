@@ -1,6 +1,6 @@
 {
- "versionCode": 166,
- "versionName": "1.0.166",
+ "versionCode": 167,
+ "versionName": "1.0.167",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Knappen Næste skifter afsnit i serier\n- Næste på fjernbetjeningen (eller Kanal op) går til næste afsnit. I film springer den 5 minutter frem\n- Forrige (eller Kanal ned) går 5 minutter tilbage\n- Vælg selv i Indstillinger under Afspilning, om Næste skal springe 5 minutter i serier også"
+ "notes": "Nyt tema, biograf på Film og telefonen som fjernbetjening\n- Nordisk: nyt tema i Indstillinger under Udseende\n- Film som biograf: tæppet går, og du skifter mellem titlerne med venstre og højre\n- Telefonen som fjernbetjening: kobl den til i Indstillinger"
 }
