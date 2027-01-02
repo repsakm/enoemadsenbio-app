@@ -1,6 +1,6 @@
 {
- "versionCode": 173,
- "versionName": "1.0.173",
+ "versionCode": 174,
+ "versionName": "1.0.174",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Fjernbetjening: lyden virker, også når tv'et ikke svarer\nKoblingen til Samsung-tv'et bliver husket rigtigt"
+ "notes": "Film og serier fra IPTV hakker ikke længere, heller ikke med tusindvis af titler\nBiografen fortsætter, når du åbner en film\nPil op i plakaterne går til rækken ovenover i stedet for menuen"
 }
