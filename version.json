@@ -1,6 +1,6 @@
 {
- "versionCode": 172,
- "versionName": "1.0.172",
+ "versionCode": 173,
+ "versionName": "1.0.173",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "Biografaften\n- Skriv op til 8 navne på telefonen, så byder tv'et velkommen, når I starter en film\n- Vælg, om der skal vises 2 forfilm først, og få en påmindelse om at slukke telefonen"
+ "notes": "Fjernbetjening: lyden virker, også når tv'et ikke svarer\nKoblingen til Samsung-tv'et bliver husket rigtigt"
 }
