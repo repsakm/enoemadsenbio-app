@@ -1,6 +1,6 @@
 {
- "versionCode": 174,
- "versionName": "1.0.174",
+ "versionCode": 175,
+ "versionName": "1.0.175",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung/app.js",
- "notes": "Film og serier fra IPTV hakker ikke længere, heller ikke med tusindvis af titler\nBiografen fortsætter, når du åbner en film\nPil op i plakaterne går til rækken ovenover i stedet for menuen"
+ "notes": "Tænd og sluk dit Samsung-tv fra telefonen: slå det til under Indstillinger i EM BIO til Windows på en pc, der altid er tændt\nVolumen, kilde og åbning af EM BIO virker også den vej, uden at appen skal installeres igen på tv'et"
 }
