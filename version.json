@@ -1,6 +1,6 @@
 {
- "versionCode": 171,
- "versionName": "1.0.171",
+ "versionCode": 172,
+ "versionName": "1.0.172",
  "apk": "https://raw.githubusercontent.com/repsakm/enoemadsenbio-app/samsung-iptv/app.js",
- "notes": "Telefonen kan også styre selve Samsung-tv'et\n- Tænd og sluk, vælg kilde og skru op og ned for tv'et fra telefonens fjernbetjening\n- Kobl det til på telefonen: swipe op, og tryk Find tv"
+ "notes": "Biografaften\n- Skriv op til 8 navne på telefonen, så byder tv'et velkommen, når I starter en film\n- Vælg, om der skal vises 2 forfilm først, og få en påmindelse om at slukke telefonen"
 }
